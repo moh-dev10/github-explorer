@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Github Power Card</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&
+    family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="hero">
+
+      <!-- Background Orbs -->
+
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="orb orb-4"></div>
+
+        <!-- Hero Content -->
+      
+        <div class="hero__content">
+          <h1 class="hero__title">GitHub <span>Explorer</span></h1>
+          <p class="hero__description">Enter a username to discover their latest work.</p>
+      
+          <div class="search-container">
+            <input type="text" id="github-username" placeholder="Enter GitHub username...">
+            <button id="search-btn">Search</button>
+          </div>
+
+          <!-- Recent Searches Box -->
+
+          <div id="recent-box" class="recent-box">
+            <span class="recent-label">Recent:</span>
+            <div id="recent-searches" class="chips-wrapper">
+              <!-- <div id="recent-searches"></div> -->
+            </div>
+            <button id="clear-history" class="clear-btn">Clear</button>
+          </div>
+          <div id="carousel-section" class="carousel-container">
+              <div id="carousel-track" class="carousel-track"></div>
+          </div>
+         <!-- Profile Card  -->
+
+          <div id="profile-card" class="profile-card" style="display: none;">
+            <img id="avatar" src="" alt="Profile Picture">
+            <div class="info">
+              <h2 id="card-name"></h2>
+
+              <div class="stats">
+                <div class="stat-item">
+                  <span id="followers-count">0</span>
+                  <span>Followers</span>
+                </div>
+                <div class="stat-item">
+                  <span id="repos-count">0</span>
+                  <span>Repos</span>
+                </div>
+              </div>
+
+              <a id="profile-link" href="#" target="_blank" class="view-btn">View Profile</a>
+
+              <p id="card-repo"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <script src="app.js"></script>
+</body>
+</html>
